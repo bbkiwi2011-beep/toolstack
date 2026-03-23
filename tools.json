@@ -6,3 +6,9 @@
     "path": "https://cdn.jsdelivr.net/gh/bbkiwi2011-beep/pdf-tools/pdf-tools.js"
   }
 }
+"image-converter": {
+  "name": "Image Converter",
+  "icon": "fas fa-image",
+  "category": "Image Tools",
+  "path": "https://cdn.jsdelivr.net/gh/bbkiwi2011-beep/image-tools/image-converter.js"
+}
